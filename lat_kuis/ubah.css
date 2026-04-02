@@ -1,0 +1,103 @@
+body{
+    background-color: beige;
+    font-family: Arial;
+    font-size: 14px;
+}
+.isi {
+    padding: 20px 80px;
+    background-color: beige;
+}
+.gambar {
+    width: 550px;
+    border: 5px solid orange;
+    border-radius: 10px;
+}
+.deskripsi {
+    font-size: 12px;
+    color: black;
+    text-align: justify;
+    padding-left: 5px;
+}
+.merah{
+    color: red;
+}
+.biru{
+    color: blue;
+}
+.isi h2{
+    margin-bottom: 20px;
+    font-weight: bold;
+}
+.deskripsi h2{
+    margin-top: 10px;
+    margin-bottom: 5px;
+    font-size: 18px;
+    color: black;
+}
+.deskripsi ol {
+    padding-left: 35px;
+    font-size: 12px;
+    color: blueviolet;
+}
+.deskripsi p{
+    margin-left: 10px;
+    margin-bottom: 5px;
+}
+
+
+.form-box{
+    width: 900px;
+    margin: 20px auto;
+    background-color: white;
+    padding: 20px;
+    border: 1px solid #ddd;
+}
+.form-box h2{
+    text-align: center;
+    margin-bottom: 20px;
+}
+.form-box label{
+    font-size: 14px;
+}
+.form-box input, .form-box select, .form-box textarea {
+    width: 100%;
+    margin-bottom: 10px;
+    padding: 8px;
+    border-radius: 5px;
+}
+input[type="radio"], input[type="checkbox"]{
+    width: auto;
+}
+.tombol{
+    display: block;
+    margin: 20px auto;
+    text-align: center;
+}
+.judul{
+    text-align: center;
+}
+
+
+.design-box{
+    width: 700px;
+    margin: 40px auto;
+    text-align: center;
+}
+.judul-design{
+    font-style: italic;
+    text-align: center;
+    font-weight: bold;
+    margin-bottom: 30px;
+    font-size: 40px;
+}
+.gambar-design{
+    width: 600px;
+    display: block;
+    margin: auto;
+}
+.text-image{
+    text-align: center;
+    margin-bottom: 5px;
+    font-weight: bold;
+    font-size: 18px;
+}
